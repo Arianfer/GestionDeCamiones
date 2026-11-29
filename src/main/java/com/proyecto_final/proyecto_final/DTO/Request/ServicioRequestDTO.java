@@ -1,6 +1,5 @@
 package com.proyecto_final.proyecto_final.DTO.Request;
 
-import com.proyecto_final.proyecto_final.Enums.Frecuencia;
 import com.proyecto_final.proyecto_final.Enums.Prioridad;
 import com.proyecto_final.proyecto_final.Enums.TipoResiduo;
 import jakarta.validation.constraints.NotBlank;
@@ -26,8 +25,8 @@ public class ServicioRequestDTO {
     @NotNull(message = "Debe especificar un tipo de residuo")
     private TipoResiduo tipoResiduo;
 
-    @NotNull(message = "Debe especificar una frecuencia")
-    private Frecuencia frecuencia;
+    @NotBlank(message = "Debe especificar al menos un día o frecuencia")
+    private String frecuencia;
 
     @NotNull(message = "La latitud es obligatoria")
     private Double latitud;

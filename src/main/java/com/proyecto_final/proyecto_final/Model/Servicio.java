@@ -1,6 +1,5 @@
 package com.proyecto_final.proyecto_final.Model;
 
-import com.proyecto_final.proyecto_final.Enums.Frecuencia;
 import com.proyecto_final.proyecto_final.Enums.Prioridad;
 import com.proyecto_final.proyecto_final.Enums.TipoResiduo;
 import jakarta.persistence.*;
@@ -32,9 +31,8 @@ public class Servicio {
     @Column(nullable = false)
     private TipoResiduo tipoResiduo;
 
-    @Enumerated(EnumType.STRING)
     @Column(nullable = false)
-    private Frecuencia frecuencia;
+    private String frecuencia;
 
     private Double latitud;
     private Double longitud;

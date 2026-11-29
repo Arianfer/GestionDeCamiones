@@ -13,8 +13,8 @@ public class RutaResponseDTO {
     private Long idRuta;
     private String nombre;
     private String descripcion;
-    private List<ServicioResponseDTO> servicios;
     private LocalDate fecha;
     private Long idChofer;
     private String nombreChofer;
+    private List<ServicioResponseDTO> servicios;
 }
